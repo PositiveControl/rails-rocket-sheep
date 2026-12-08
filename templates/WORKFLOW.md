@@ -333,7 +333,7 @@ A feature with more than one slice lands on a feature branch, not on `main`. Eac
 
 ## Autopilot
 
-A multi-slice feature can run from its first open slice to a ready feature PR with nobody at the keyboard. The gates stay. Each question a command would put to the developer is answered from a policy, and the answer is written down. Spec: `docs/system/autopilot.md`; what a step reads: `docs/system/autopilot-steps.md`. Why: `docs/adr/0016-an-accepted-design-may-run-itself.md`.
+A multi-slice feature can run from its first open slice to a ready feature PR with nobody at the keyboard. The gates stay. Each question a command would put to the developer is answered from a policy, and the answer is written down. Spec: `docs/system/autopilot.md`; what a step reads: `docs/system/autopilot-steps.md`. Why: `docs/adr/0016-an-accepted-design-may-run-itself.md`. The driver is frozen at its current version: it keeps working, and receives no further autopilot changes.
 
 - **Consent at G1.** After the design is approved, `/feature_plan` asks whether to run the feature on autopilot. The default is no. On yes it writes `**Autopilot:** on` into the design doc and creates the feature's **autopilot log** with the policy as approved, including any changes the developer made. A feature past G1 can be switched on by a G1 amendment, which is also approved by the developer.
 - **Two keys.** The commands follow their *Autopilot* paragraphs only when the design doc has the line **and** `AUTOPILOT=1` is set. Only the driver sets the variable, so a person running a command by hand on the same feature still gets every question.
