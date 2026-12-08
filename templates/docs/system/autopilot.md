@@ -2,6 +2,10 @@
 
 **Status:** Complete
 
+**The driver is frozen.** `bin/autopilot`, its guard (`bin/hooks/autopilot_guard`)
+and this spec stay as they were at #89. They keep working as documented, but they
+no longer receive autopilot changes: no new features, and no later fixes ported in.
+
 Autopilot runs an approved multi-slice feature from its first open slice to a
 ready feature PR with nobody at the keyboard. It does not remove the gates. Each
 point where a command would ask the developer gets a written answer, the
